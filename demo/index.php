@@ -4,7 +4,7 @@ $base = is_file(__DIR__ . '/kjoukasou_seido.php') ? __DIR__ : dirname((string)$_
 require $base . '/kjoukasou_seido.php';
 $url = 'https://proto.exbridge.jp/kjoukasou/';
 $kapp = '1d73d3617f931c7d';   // Kurage App Store の商品の番号
-$book = '';   // 本のページ（公開したら入れる）
+$book = 'https://www.exdirect.net/mind/joukasou-kigen-kanri-shinjigyou';   // 本のページ（公開したら入れる）
 $title = '浄化槽の管理システム｜保守点検・清掃・法定検査（7条・11条）の期限と記録票・顧客台帳（Kurage 浄化槽管理台帳）';
 $desc = '浄化槽の保守点検・清掃の会社のための、浄化槽の管理システムのデモです。浄化槽を1基ずつ台帳にし、処理方式と人槽ごとの保守点検の期限、年1回の清掃、7条検査・11条検査の期限、点検の記録票、指摘と直し、月の予定、お客様への報告書とCSVまで。スマホで記録できます。';
 $share = '【Kurage 浄化槽管理台帳】浄化槽を1基ずつ台帳にし、保守点検・清掃・法定検査（7条・11条）の期限を並べ、点検の記録票とお客様への報告書まで作るシステムのデモ。';
