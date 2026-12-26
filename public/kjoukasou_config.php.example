@@ -1,0 +1,15 @@
+<?php
+/** Kurage 浄化槽管理台帳 の設定。このファイルを kjoukasou_config.php という名前で、kjoukasou.php と同じ場所に置く。 */
+define('JK_ORG_NAME', '株式会社サンプル浄化槽');        // 画面と記録・報告書に出す会社の名前
+define('JK_ORG_TEL', '');                               // 記録・報告書に出す電話番号
+define('JK_ORG_NOTE', '');                              // 記録・報告書に出す登録や許可の番号（書いたとおりに出す。空なら出さない）
+define('JK_SETUP_PASS', '');                            // 最初の1人を登録するときだけ使う合言葉。長いものを決めて書く。登録が済んだら消してよい
+
+// AI（MCP）の窓口。空なら窓口は閉じている（docs/02_ai_mcp.md）
+define('JK_API_TOKEN', '');
+// 写真・PDF の1ファイルの大きさの上限（MB）。サーバーの upload_max_filesize と post_max_size もあわせて確かめる
+define('JK_FILE_MAX_MB', 10);
+// 画面の色（初めは #17688f）
+// define('JK_BRAND_COLOR', '#17688f');
+// データの置き場（初めは kjoukasou.php と同じ場所の kjoukasou_data/。公開フォルダの外に置けるなら、そのほうが安全）
+// define('JK_DATA_DIR', __DIR__ . '/kjoukasou_data');

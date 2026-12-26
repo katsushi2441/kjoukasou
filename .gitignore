@@ -1,0 +1,6 @@
+outputs/
+*.sqlite
+kjoukasou_data/
+public/kjoukasou_config.php
+__pycache__/
+.env
