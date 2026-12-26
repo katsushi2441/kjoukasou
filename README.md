@@ -13,6 +13,7 @@
 
 - MIT License / 株式会社エクスブリッジ
 - デモ: https://proto.exbridge.jp/kjoukasou/ （架空の管理会社。訪問した人ごとに別のデータで、2日で消えます）
+- 導入版（Kurage App Store）: https://kappstore.exbridge.jp/app.php?id=1d73d3617f931c7d
 - 置き方: [docs/01_setup.md](docs/01_setup.md) ／ AI のつなぎ方: [docs/02_ai_mcp.md](docs/02_ai_mcp.md) ／ 法令・通知の出どころ: [docs/03_sources.md](docs/03_sources.md) ／ 入れていないもの: [data/NOTICE.md](data/NOTICE.md)
 
 ## できること
